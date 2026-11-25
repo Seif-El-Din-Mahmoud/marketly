@@ -1,3 +1,7 @@
+# Project
+
+https://github.com/orgs/DEPI-ecom/repositories
+
 # Marketly
 
 Marketly is a microservices-based e-commerce platform designed to provide
@@ -20,26 +24,10 @@ Coming soon.
 
 - Docker
 - Kubernetes
-- Jenkins
+- Github Actions
 - Terraform
 - Ansible
 - AWS
 - Nginx
 - Prometheus
 - Grafana
-
-## Project Structure
-
-Coming soon.
-
-## Getting Started
-
-Coming soon.
-
-## CI/CD
-
-Coming soon.
-
-## Monitoring
-
-Coming soon.
