@@ -1,4 +1,4 @@
-# Project
+# Project (the actual source code and associated documents are managed in a github organization)
 
 https://github.com/orgs/DEPI-ecom/repositories
 
